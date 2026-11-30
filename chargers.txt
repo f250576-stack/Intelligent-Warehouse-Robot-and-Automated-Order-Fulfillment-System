@@ -1,0 +1,3 @@
+ChargerID,LocationID,NumberOfSlots
+C01,L03,2
+C02,L04,1

@@ -1,0 +1,17 @@
+LocationID,Type,Name
+L01,PACKING,Packing Station A
+L02,PACKING,Packing Station B
+L03,CHARGING,Charging Bay 1
+L04,CHARGING,Charging Bay 2
+L05,RACK,Rack Zone 1
+L06,RACK,Rack Zone 2
+L07,RACK,Rack Zone 3
+L08,RACK,Rack Zone 4
+L09,RACK,Rack Zone 5
+L10,RACK,Rack Zone 6
+L11,RACK,Rack Zone 7
+L12,RACK,Rack Zone 8
+L13,RACK,Rack Zone 9
+L14,RACK,Rack Zone 10
+L15,RACK,Spare Zone 11
+L16,RACK,Spare Zone 12

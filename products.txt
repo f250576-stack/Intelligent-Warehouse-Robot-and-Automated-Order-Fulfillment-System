@@ -1,0 +1,11 @@
+ProductID,Name,UnitWeight,ReorderLevel
+P101,Steel_Bolt,0.5,40
+P102,Hex_Nut,0.3,30
+P103,Wrench_Set,3.0,10
+P104,Power_Drill,4.5,8
+P105,Safety_Helmet,1.2,15
+P106,Toolbox,6.0,5
+P107,Cable_Roll,8.0,6
+P108,Paint_Can,12.0,4
+P109,Welding_Mask,2.0,5
+P110,Motor_Unit,25.0,2
